@@ -52,7 +52,7 @@
                             <children>
                                 <Circle radius="38.0" styleClass="shape-circle"/>
                                 <Rectangle width="96.0" height="76.0" arcWidth="22.0" arcHeight="22.0" styleClass="shape-rect"/>
-                                <Polygon points="0.0,90.0 45.0,0.0 90.0,90.0" styleClass="shape-poly"/>
+                                <Polygon points="0.0,90.0,45.0,0.0,90.0,90.0" styleClass="shape-poly"/>
                             </children>
                         </HBox>
                         <PieChart fx:id="interestChart" title="Project Focus Areas" labelsVisible="true" prefHeight="260.0"/>
