@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.chart.PieChart?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.shape.Circle?>
+<?import javafx.scene.shape.Polygon?>
+<?import javafx.scene.shape.Rectangle?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="org.example.MainController"
+            prefHeight="620.0"
+            prefWidth="980.0"
+            styleClass="root-pane">
+    <top>
+        <VBox spacing="8.0" alignment="CENTER" styleClass="header-box">
+            <children>
+                <Label text="Aazma" rotate="-14.0" styleClass="name-label"/>
+                <Label text="CSC311 GUI Basics Showcase" styleClass="subtitle-label"/>
+            </children>
+        </VBox>
+    </top>
+
+    <center>
+        <HBox spacing="24.0" styleClass="content-box">
+            <children>
+                <VBox spacing="14.0" styleClass="card-box" prefWidth="360.0">
+                    <children>
+                        <Label text="Image + Controls" styleClass="section-title"/>
+                        <ImageView fx:id="sampleImageView"
+                                   fitWidth="320.0"
+                                   fitHeight="190.0"
+                                   preserveRatio="false"
+                                   styleClass="image-frame"/>
+                        <Button text="Update Message" onAction="#handleActionButton" styleClass="action-button"/>
+                        <Label fx:id="statusLabel"
+                               text="Press the button to show interaction."
+                               wrapText="true"
+                               styleClass="status-label"/>
+                    </children>
+                </VBox>
+
+                <VBox spacing="14.0" styleClass="card-box" prefWidth="520.0">
+                    <children>
+                        <Label text="Shapes + Chart" styleClass="section-title"/>
+                        <HBox spacing="14.0" styleClass="shapes-row">
+                            <children>
+                                <Circle radius="38.0" styleClass="shape-circle"/>
+                                <Rectangle width="96.0" height="76.0" arcWidth="22.0" arcHeight="22.0" styleClass="shape-rect"/>
+                                <Polygon points="0.0,90.0 45.0,0.0 90.0,90.0" styleClass="shape-poly"/>
+                            </children>
+                        </HBox>
+                        <PieChart fx:id="interestChart" title="Project Focus Areas" labelsVisible="true" prefHeight="260.0"/>
+                    </children>
+                </VBox>
+            </children>
+        </HBox>
+    </center>
+</BorderPane>

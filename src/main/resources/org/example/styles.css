@@ -1,0 +1,88 @@
+.root-pane {
+    -fx-background-color: linear-gradient(to bottom right, #f4f9ff 0%, #e8efff 48%, #f9fbff 100%);
+    -fx-padding: 16;
+}
+
+.header-box {
+    -fx-padding: 10 0 14 0;
+}
+
+.name-label {
+    -fx-font-size: 44px;
+    -fx-font-family: "Bookman Old Style";
+    -fx-font-weight: bold;
+    -fx-text-fill: #083b73;
+    -fx-effect: dropshadow(gaussian, rgba(14, 54, 104, 0.35), 9, 0.25, 1, 2);
+}
+
+.subtitle-label {
+    -fx-font-size: 17px;
+    -fx-font-family: "Trebuchet MS";
+    -fx-text-fill: #2b4f73;
+}
+
+.content-box {
+    -fx-padding: 8 4 8 4;
+}
+
+.card-box {
+    -fx-padding: 14;
+    -fx-background-color: rgba(255, 255, 255, 0.82);
+    -fx-border-color: #b1c7df;
+    -fx-border-radius: 14;
+    -fx-background-radius: 14;
+}
+
+.section-title {
+    -fx-font-size: 20px;
+    -fx-font-family: "Candara";
+    -fx-font-weight: bold;
+    -fx-text-fill: #0d355f;
+}
+
+.image-frame {
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.22), 8, 0.2, 0, 2);
+    -fx-border-color: #7797bd;
+    -fx-border-width: 2;
+}
+
+.action-button {
+    -fx-font-size: 14px;
+    -fx-font-family: "Verdana";
+    -fx-background-color: linear-gradient(to bottom, #2878c8 0%, #195da0 100%);
+    -fx-text-fill: white;
+    -fx-background-radius: 9;
+    -fx-padding: 8 14 8 14;
+}
+
+.action-button:hover {
+    -fx-background-color: linear-gradient(to bottom, #3f8fda 0%, #2571ba 100%);
+}
+
+.status-label {
+    -fx-font-size: 13px;
+    -fx-font-family: "Verdana";
+    -fx-text-fill: #143f67;
+}
+
+.shapes-row {
+    -fx-padding: 6 0 6 0;
+}
+
+.shape-circle {
+    -fx-fill: #f7942f;
+    -fx-stroke: #bc6213;
+    -fx-stroke-width: 2;
+}
+
+.shape-rect {
+    -fx-fill: #30a671;
+    -fx-stroke: #1e7f54;
+    -fx-stroke-width: 2;
+}
+
+.shape-poly {
+    -fx-fill: #d94a68;
+    -fx-stroke: #9b2f49;
+    -fx-stroke-width: 2;
+}
